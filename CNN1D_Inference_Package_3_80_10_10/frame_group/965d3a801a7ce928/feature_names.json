@@ -1,0 +1,45 @@
+{
+  "floor": [
+    "floor_drift",
+    "floor_Tn",
+    "floor_pga",
+    "floor_ss",
+    "floor_s1",
+    "floor_saT1",
+    "floor_ds575",
+    "floor_CVN",
+    "floor_res_drift",
+    "story_id",
+    "story_height_in",
+    "n_stories",
+    "n_bays",
+    "n_connections",
+    "irregularity_ratio"
+  ],
+  "bay": [
+    "bay_length_in",
+    "beam_tf_in",
+    "beam_tw_in",
+    "beam_bf_in",
+    "beam_db_in",
+    "beam_Mp_kip_in",
+    "beam_Lb_over_db",
+    "bay_position",
+    "col_tcf_L_in",
+    "col_tcw_L_in",
+    "col_bcf_L_in",
+    "col_dc_L_in",
+    "panel_zone_ratio_yield_L",
+    "panel_zone_ratio_ultimate_L",
+    "col_tcf_R_in",
+    "col_tcw_R_in",
+    "col_bcf_R_in",
+    "col_dc_R_in",
+    "panel_zone_ratio_yield_R",
+    "panel_zone_ratio_ultimate_R"
+  ],
+  "output_order": [
+    "left",
+    "right"
+  ]
+}
